@@ -26,3 +26,7 @@ Power BI | DAX | Interactive Slicers | KPI Cards | Data Visualization | Time Ser
 ## Dataset
 Self-collected Daily Routine Dataset
 
+🔗 Author
+
+Riya Basera
+
